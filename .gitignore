@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+
+# Electron / Node
+node_modules/
+
+# Logs
+*.log
+
+# Local env / editor
+.env
+.vscode/
+.idea/
+
+# Runtime outputs
+output/
+outputs/
